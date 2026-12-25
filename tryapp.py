@@ -1,5 +1,5 @@
+import streamlit as st
 from openai import OpenAI
-
 NVIDIA_API_KEY=st.secrets["NVIDIA_API_KEY"]
 
 client = OpenAI(
@@ -7,7 +7,7 @@ client = OpenAI(
   api_key = NVIDIA_API_KEY
 )
 
-import streamlit as st
+
 
 st.title("Your Personal Ai BMI Companion")
 name = st.text_input("Enter your name: ")
